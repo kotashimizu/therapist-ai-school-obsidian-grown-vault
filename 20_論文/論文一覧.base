@@ -4,11 +4,11 @@ filters:
     - file.ext == "md"
 views:
   - type: table
-    name: "論文一覧"
+    name: 論文一覧
     order:
       - file.name
-      - note.著者
-      - note.年
-      - note.雑誌
-      - note.キーワード
-      - note.status
+      - 著者
+      - 年
+      - 雑誌
+      - キーワード
+      - status
