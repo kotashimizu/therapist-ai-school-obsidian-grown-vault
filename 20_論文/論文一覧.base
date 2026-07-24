@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.inFolder("20_論文")
+    - file.ext == "md"
+views:
+  - type: table
+    name: "論文一覧"
+    order:
+      - file.name
+      - note.著者
+      - note.年
+      - note.雑誌
+      - note.キーワード
+      - note.status

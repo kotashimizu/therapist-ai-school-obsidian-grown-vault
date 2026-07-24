@@ -1,0 +1,10 @@
+.DS_Store
+.trash/
+
+# Obsidianが各自の環境で作る作業状態
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# 受講生ごとのプラグイン本体や設定は配布物に含めない
+.obsidian/plugins/
